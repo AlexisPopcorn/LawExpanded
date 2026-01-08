@@ -1,0 +1,4 @@
+D:\Documentos\Rimworld.v1.5.4038\Mods\LawAndOrder\1.5\Assemblies\LawExpanded.dll
+C:\Users\ser\source\repos\LawExpanded\LawExpanded\obj\Debug\LawExpanded.csproj.AssemblyReference.cache
+C:\Users\ser\source\repos\LawExpanded\LawExpanded\obj\Debug\LawExpanded.csproj.CoreCompileInputs.cache
+C:\Users\ser\source\repos\LawExpanded\LawExpanded\obj\Debug\LawExpanded.dll

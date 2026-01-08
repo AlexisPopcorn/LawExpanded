@@ -1,0 +1,43 @@
+<Defs>
+<LawExpanded.CrimeDef>
+    <defName>Theft</defName>
+    <workerClass>LawExpanded.Theft_CrimeWorker</workerClass>
+    <label>Theft</label>
+    <description>Getting robbed lol</description>
+    <sentenceMinDays>10</sentenceMinDays>
+    <sentenceMaxDays>20</sentenceMaxDays>
+    <baseChance>0.5</baseChance>
+</LawExpanded.CrimeDef>
+<LawExpanded.CrimeDef>
+    <defName>Arson</defName>
+    <label>Arson</label>
+    <description>Putting things on fire</description>
+    <sentenceMinDays>10</sentenceMinDays>
+    <sentenceMaxDays>20</sentenceMaxDays>
+    <baseChance>0.5</baseChance>
+</LawExpanded.CrimeDef>
+<LawExpanded.CrimeDef>
+    <defName>Assault</defName>
+    <label>Assault</label>
+    <description>attacking ppl</description>
+    <sentenceMinDays>10</sentenceMinDays>
+    <sentenceMaxDays>20</sentenceMaxDays>
+    <baseChance>0.5</baseChance>
+</LawExpanded.CrimeDef>
+<LawExpanded.CrimeDef>
+    <defName>Murder</defName>
+    <label>Murder</label>
+    <description>the whole point of the game.</description>
+    <sentenceMinDays>10</sentenceMinDays>
+    <sentenceMaxDays>20</sentenceMaxDays>
+    <baseChance>0.1</baseChance>
+</LawExpanded.CrimeDef>
+<LawExpanded.CrimeDef>
+    <defName>Sabotage</defName>
+    <label>sabotage</label>
+    <description>destroying property</description>
+    <sentenceMinDays>10</sentenceMinDays>
+    <sentenceMaxDays>20</sentenceMaxDays>
+    <baseChance>0.2</baseChance>
+</LawExpanded.CrimeDef>
+</Defs>

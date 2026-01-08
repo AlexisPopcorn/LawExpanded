@@ -1,0 +1,16 @@
+<Defs>
+    <JobDef>
+        <defName>LawEx_Job_BreakdownBuilding</defName>
+        <driverClass>LawExpanded.JobDriver_BreakdownBuilding</driverClass>
+        <reportString>Breaking down...</reportString>
+        <casualInterruptible>true</casualInterruptible>
+    </JobDef>
+
+    <JobDef>
+        <defName>LawEx_Job_BreakdownZzztt</defName>
+        <driverClass>LawExpanded.JobDriver_BreakdownZzztt</driverClass>
+        <reportString>Causing short-circuit...</reportString>
+        <casualInterruptible>true</casualInterruptible>
+    </JobDef>
+
+</Defs>
